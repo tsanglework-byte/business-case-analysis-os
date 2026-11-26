@@ -1,0 +1,13 @@
+{
+  "name": "business-case-analysis-os",
+  "owner": {
+    "name": "tsanglework-byte"
+  },
+  "plugins": [
+    {
+      "name": "business-case-analysis",
+      "source": "./plugins/business-case-analysis",
+      "description": "Skill phân tích business case tiếng Việt dựa trên Prompt tổng phân tích Business Case v3."
+    }
+  ]
+}
